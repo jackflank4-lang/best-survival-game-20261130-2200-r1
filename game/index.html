@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emberfall Isle — a survival game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <header id="top">
+      <span id="dayLabel">Day 1</span>
+      <span id="clockLabel">Morning</span>
+      <span id="weatherLabel">Clear</span>
+      <span id="scoreLabel">Wolves driven off: 0</span>
+    </header>
+    <canvas id="game" width="960" height="600"></canvas>
+    <div id="hud">
+      <div class="bars">
+        <div class="barRow"><label>Health</label><div class="bar"><div id="hpFill"></div></div><span id="hpText">100 / 100</span></div>
+        <div class="barRow"><label>Hunger</label><div class="bar"><div id="hungerFill"></div></div><span id="hungerText">100 / 100</span></div>
+      </div>
+      <div class="inv">
+        <span class="slot">Wood <b id="invWood">0</b></span>
+        <span class="slot">Stone <b id="invStone">0</b></span>
+        <span class="slot">Glowberries <b id="invBerry">2</b></span>
+      </div>
+      <div class="actions">
+        <button id="btnFire" type="button">Campfire (5 wood + 3 stone)</button>
+        <button id="btnFence" type="button">Fence (4 wood)</button>
+        <button id="btnEat" type="button">Eat berry (F)</button>
+      </div>
+    </div>
+    <p id="msg"></p>
+    <div id="help">
+      <b>How to survive Emberfall Isle</b>
+      <p>WASD or arrows to walk. Click a tree, rock or pink bush to gather it.
+      Click a wolf to swing your axe. Build a campfire before night — its light
+      keeps the ash-wolves back and warms you. Fences block them. Eat glowberries
+      when hunger runs low. Keys: F eat, 1 campfire, 2 fence, Esc cancel, M mute, R restart.</p>
+      <button id="helpClose" type="button">Got it</button>
+    </div>
+    <div id="over" class="hidden">
+      <h2>The island keeps your bones</h2>
+      <p id="overStats"></p>
+      <p>Press R or click below to wash up on the shore again.</p>
+      <button id="againBtn" type="button">Try again (R)</button>
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

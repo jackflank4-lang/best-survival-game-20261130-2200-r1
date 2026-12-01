@@ -1,0 +1,103 @@
+/* Emberfall Isle — HUD in the same flat moss-and-ember art as the world. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #20261d;
+  color: #f2ead8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#wrap {
+  width: 960px;
+  margin: 0 auto;
+  padding: 12px 0 24px;
+}
+#top {
+  display: flex;
+  gap: 18px;
+  align-items: baseline;
+  padding: 6px 2px 10px;
+  font-size: 15px;
+}
+#top span:first-child { font-weight: 700; font-size: 18px; color: #ffd34d; }
+#top span { color: #cfd6c2; }
+#game {
+  display: block;
+  width: 960px;
+  height: 600px;
+  border: 3px solid #4a5a3c;
+  border-radius: 8px;
+  background: #6f9151;
+  cursor: crosshair;
+}
+#hud {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.bars { display: flex; flex-direction: column; gap: 6px; }
+.barRow { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.barRow label { width: 52px; color: #cfd6c2; }
+.bar {
+  width: 180px;
+  height: 14px;
+  background: #141810;
+  border: 1px solid #4a5a3c;
+  border-radius: 7px;
+  overflow: hidden;
+}
+.bar div { height: 100%; width: 100%; transition: width 0.2s; }
+#hpFill { background: #5da85a; }
+#hungerFill { background: #e8a13c; }
+.barRow span { min-width: 64px; font-variant-numeric: tabular-nums; }
+.inv { display: flex; gap: 10px; }
+.slot {
+  background: #2c3626;
+  border: 1px solid #4a5a3c;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 13px;
+}
+.slot b { color: #ffd34d; font-size: 15px; }
+.actions { display: flex; gap: 8px; margin-left: auto; }
+button {
+  background: #e8a13c;
+  color: #241a08;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: #f2b45a; }
+button:disabled { background: #4a4a42; color: #8a8a80; cursor: not-allowed; }
+button.active { outline: 3px solid #ffd34d; }
+#msg {
+  min-height: 20px;
+  margin: 8px 2px 0;
+  color: #ffd34d;
+  font-size: 14px;
+}
+#help {
+  margin-top: 10px;
+  background: #2c3626;
+  border: 1px solid #4a5a3c;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+#help p { margin: 6px 0 10px; color: #cfd6c2; }
+#over {
+  margin-top: 12px;
+  background: #3a1f1a;
+  border: 1px solid #8a4a3c;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+}
+#over h2 { margin: 0 0 8px; color: #ff8a7a; }
+#over p { margin: 4px 0 12px; color: #e8d5c8; }
+.hidden { display: none !important; }
